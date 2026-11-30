@@ -1,162 +1,281 @@
 
-# AI Prompt Log
+# TechAssist AI - AI Usage Log
 
 **Student:** Orion Medrano  
-**Course:** COSC 4272 Senior Assessment  
+**Course:** COSC 4272 - Senior Assessment  
 **University:** Lamar University  
-**Project:** TechAssist AI  
 **AI Tool:** ChatGPT  
-**Development Date:** November 24, 2026  
+**Project:** TechAssist AI  
 
-## 1. Purpose of AI Usage
+## Purpose
 
-ChatGPT was used as an AI-assisted development
-tool throughout the creation of TechAssist AI.
+This document records the use of artificial
+intelligence throughout the software development
+lifecycle of TechAssist AI.
 
-The purpose was to assist with project planning,
-source code generation, interface design,
-application functionality, and documentation.
+Prompts identified as summaries represent
+reconstructed development requests rather
+than exact conversation transcripts.
 
-## 2. Development Sessions
+## Interaction 1 - Project Planning
 
-### Session 1: Project Planning
+**Prompt (Summary):**
+Help me develop an AI-assisted technical
+support application for my professional portfolio.
 
-**Development Request:**
-Create an IT support assistant suitable for
-a professional GitHub portfolio.
+**AI Response:**
+Recommended the TechAssist AI concept,
+development approach, technologies,
+and project structure.
 
-**AI Contribution:**
-Suggested the TechAssist AI concept, project
-structure, technologies, and application features.
+**Student Refinements:**
+Selected the technical support concept and
+approved the proposed development approach.
 
-**Result:**
-Established the application requirements and
-development plan.
+**Final Result:**
+Established the project direction.
 
-### Session 2: HTML Development
+## Interaction 2 - HTML Interface
 
-**Development Request:**
-Create the HTML interface for the technical
-support assistant.
+**Prompt (Summary):**
+Generate the HTML structure for TechAssist AI.
 
-**AI Contribution:**
-Generated the HTML structure, conversation
-window, input field, navigation, and
-troubleshooting buttons.
+**AI Response:**
+Generated an interactive chat interface,
+message input, send button, quick-action
+buttons, and conversation controls.
 
-**Result:**
-Implemented the application's user interface.
+**Student Refinements:**
+Implemented the HTML within the GitHub
+project directory.
 
-### Session 3: CSS Development
+**Final Result:**
+Created the application interface.
 
-**Development Request:**
-Style the application to match the professional
-portfolio's charcoal, yellow, and orange theme.
+## Interaction 3 - CSS Design
 
-**AI Contribution:**
-Generated responsive CSS styling for the
-application, including chat messages, buttons,
-containers, and mobile layouts.
+**Prompt (Summary):**
+Style the application using a charcoal
+background with yellow and orange accents.
 
-**Result:**
-Deployed a consistent and professional interface.
+**AI Response:**
+Generated CSS for the application layout,
+chat messages, buttons, and responsive design.
 
-### Session 4: JavaScript Development
+**Student Refinements:**
+Selected the color scheme to maintain
+consistency with the professional portfolio.
 
-**Development Request:**
-Implement functional technical troubleshooting
-responses and chatbot interaction.
+**Final Result:**
+Created a visually consistent interface.
 
-**AI Contribution:**
-Generated JavaScript functions for keyword
-recognition, message handling, troubleshooting
-responses, and conversation clearing.
+## Interaction 4 - JavaScript Implementation
 
-**Result:**
-Created a functional rule-based assistant.
+**Prompt (Summary):**
+Develop the JavaScript functionality for
+the technical support assistant.
 
-### Session 5: Functionality Improvements
+**AI Response:**
+Generated keyword recognition, message
+handling, troubleshooting responses,
+quick actions, and conversation controls.
 
-**Development Request:**
+**Student Refinements:**
+Implemented the JavaScript source code
+and deployed the application.
+
+**Final Result:**
+Created a functional troubleshooting assistant.
+
+## Interaction 5 - Functionality Enhancement
+
+**Prompt (Summary):**
 Improve the assistant's troubleshooting
-capabilities and conversation context.
+logic and conversation handling.
 
-**AI Contribution:**
-Generated an upgraded JavaScript implementation
-with conversation state, diagnostic questions,
-conditional responses, issue resolution
-verification, and support escalation.
+**AI Response:**
+Generated an improved implementation with
+conversation state, diagnostic questions,
+conditional responses, and resolution checks.
 
-**Result:**
-The assistant could provide different solutions
-based on user responses.
+**Student Refinements:**
+Replaced the original JavaScript implementation
+with the enhanced version and tested its behavior.
 
-### Session 6: Application Testing
+**Final Result:**
+Improved contextual troubleshooting functionality.
 
-**Development Request:**
-Review application screenshots and verify
-troubleshooting functionality.
+## Interaction 6 - Application Testing
 
-**AI Contribution:**
-Reviewed screenshots and identified evidence
-of network diagnosis, conditional responses,
-and hardware troubleshooting.
+**Prompt (Summary):**
+Review the application screenshots and
+evaluate the troubleshooting functionality.
 
-**Result:**
-Successfully demonstrated multiple
-troubleshooting features.
+**AI Response:**
+Reviewed network diagnosis, conditional
+troubleshooting responses, and hardware
+diagnostic questions.
 
-### Session 7: Documentation
+**Student Refinements:**
+Performed application testing and captured
+screenshots of the demonstrated features.
 
-**Development Request:**
-Create professional project documentation
-for the GitHub repository and portfolio.
+**Final Result:**
+Collected evidence of working functionality.
 
-**AI Contribution:**
-Assisted with writing the project README,
-portfolio description, and AI prompt log.
+## Interaction 7 - Screenshot Requirements
 
-**Result:**
-Documented the application, technologies,
-features, limitations, and development process.
+**Prompt (Actual):**
+does it have to be 6 screenshots
 
-## 3. Student Contributions
+**AI Response:**
+Explained that the original portfolio
+instructions did not specify a minimum
+number of screenshots.
 
-- Selected and approved the project concept.
-- Created and organized the GitHub project files.
+**Student Refinements:**
+Selected three screenshots demonstrating
+network diagnosis, network troubleshooting,
+and hardware diagnosis.
+
+**Final Result:**
+Established the project screenshot collection.
+
+## Interaction 8 - AI Usage Verification
+
+**Prompt (Actual):**
+was i allowed to use ai to make the ai assistant
+
+**AI Response:**
+Explained that AI-assisted software development
+was an intended component of the assignment.
+
+**Student Refinements:**
+Continued development while documenting
+the use of ChatGPT.
+
+**Final Result:**
+Established transparent AI usage documentation.
+
+## Interaction 9 - AI Model Requirements
+
+**Prompt (Actual):**
+it doesnt say anything about live ai model does it
+
+**AI Response:**
+Explained that the assignment did not explicitly
+require a live AI model or external AI API.
+
+**Student Refinements:**
+Retained the existing rule-based application
+architecture.
+
+**Final Result:**
+Maintained a client-side implementation without
+external AI service dependencies.
+
+## Interaction 10 - Application Evaluation
+
+**Prompt (Actual):**
+do we need to add to it?
+
+**AI Response:**
+Recommended reviewing input validation,
+error handling, code comments, testing,
+documentation, and Git commit history
+instead of unnecessarily rebuilding
+the application.
+
+**Student Refinements:**
+Continued with the documentation and
+requirements specification process.
+
+**Final Result:**
+Established a final quality assurance plan.
+
+## Interaction 11 - Project Planning Documentation
+
+**Prompt (Summary):**
+Continue with the required project planning
+document.
+
+**AI Response:**
+Generated a project planning document
+covering the problem statement, objectives,
+functional requirements, system features,
+software design, technology stack,
+and development timeline.
+
+**Student Refinements:**
+Reviewed the proposed project planning
+documentation for the existing application.
+
+**Final Result:**
+Prepared PROJECT_PLAN.md.
+
+## Interaction 12 - Requirements Specification
+
+**Prompt (Summary):**
+Continue with the requirements specification.
+
+**AI Response:**
+Generated functional requirements,
+non-functional requirements, assumptions,
+project scope, and acceptance criteria.
+
+**Student Refinements:**
+Reviewed the requirements against the
+existing application functionality.
+
+**Final Result:**
+Prepared requirements.md.
+
+## Student Contributions
+
+- Selected the application concept.
+- Established the visual design preferences.
+- Created and organized the GitHub repository.
 - Implemented AI-generated source code.
-- Committed and deployed the application.
-- Performed functional testing.
+- Published the application through GitHub Pages.
+- Performed application testing.
 - Captured application screenshots.
-- Integrated the project into the portfolio.
-- Reviewed the AI-generated documentation.
+- Integrated the application into the portfolio.
+- Reviewed AI-assisted project documentation.
 
-## 4. AI Limitations
+## AI Limitations
 
-AI-generated code requires human review and
-testing to ensure that it functions correctly.
+ChatGPT assisted with software planning,
+design, coding, testing guidance, and
+documentation.
 
-TechAssist AI currently uses predefined rules
-and conditional logic rather than a generative
-AI language model.
+The application itself uses a rule-based
+expert system rather than a live generative
+AI model.
 
-## 5. Reflection
+AI-generated code and documentation require
+human review and verification.
+
+## Reflection
 
 This project demonstrated how artificial
-intelligence can assist with software
-development, interface design, problem-solving,
-and technical documentation.
+intelligence can assist throughout the
+software development lifecycle.
 
-The development process also demonstrated the
-importance of testing AI-generated code,
-understanding application logic, and verifying
-functionality before deployment.
+AI-assisted development helped establish
+the application architecture, generate
+source code, improve functionality,
+and produce technical documentation.
 
-## 6. AI Usage Disclosure
+The project also demonstrated the importance
+of human oversight, functional testing,
+requirements analysis, and understanding
+AI-generated software before deployment.
 
-ChatGPT was used extensively to assist with
-planning, generating source code, improving
-application functionality, and documentation.
+## AI Usage Disclosure
 
-The student implemented, deployed, and tested
-the application through GitHub Pages.
+ChatGPT was used extensively throughout
+the development of TechAssist AI.
+
+The student selected the project direction,
+implemented the generated code, deployed
+the application, and performed testing.
