@@ -458,12 +458,25 @@ Please provide:
 Do not include passwords or private information.`;
 }
 
-// Send a message
+
+// Send a message with input validation and error handling
 function sendMessage() {
 
     const message = userInput.value.trim();
 
+    // Prevent empty or duplicate submissions
     if (message === "" || sendButton.disabled) {
+        return;
+    }
+
+    // Validate maximum message length
+    if (message.length > 500) {
+
+        addMessage(
+            "Please limit your message to 500 characters.",
+            "assistant"
+        );
+
         return;
     }
 
@@ -474,12 +487,34 @@ function sendMessage() {
 
     responseTimer = setTimeout(() => {
 
-        const response = getResponse(message);
+        try {
 
-        addMessage(response, "assistant");
+            // Generate and display troubleshooting response
+            const response = getResponse(message);
 
-        sendButton.disabled = false;
-        userInput.focus();
+            addMessage(response, "assistant");
+
+        } catch (error) {
+
+            // Record unexpected errors for debugging
+            console.error("TechAssist AI error:", error);
+
+            currentTopic = null;
+            stage = "initial";
+
+            addMessage(
+                "An unexpected error occurred. " +
+                "Please try describing your issue again.",
+                "assistant"
+            );
+
+        } finally {
+
+            // Restore application controls
+            sendButton.disabled = false;
+            responseTimer = null;
+            userInput.focus();
+        }
 
     }, 600);
 }
