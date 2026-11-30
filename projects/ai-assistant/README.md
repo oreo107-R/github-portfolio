@@ -157,6 +157,7 @@ Processes user input, identifies troubleshooting
 categories, maintains conversation state,
 and generates conditional responses.
 
+
 ## 9. Project Structure
 
     ai-assistant/
@@ -167,6 +168,7 @@ and generates conditional responses.
     ├── PROJECT_PLAN.md
     ├── requirements.md
     ├── AI_PROMPT_LOG.md
+    ├── TESTING.md
     └── screenshots/
         ├── network-diagnosis.png
         ├── network-solution.png
@@ -186,23 +188,41 @@ and generates conditional responses.
 
 ![Hardware Troubleshooting](screenshots/hardware.png)
 
+
 ## 11. Testing and Debugging
 
-Initial application testing was performed
-through the deployed GitHub Pages website.
+Manual functional testing was completed
+through the deployed GitHub Pages application.
 
-Initial testing demonstrated:
+| Testing Metric | Result |
+|---|---|
+| Total Test Cases | 19 |
+| Passed | 19 |
+| Failed | 0 |
+| Pending | 0 |
+| Pass Rate | 100% |
 
-- Network problem recognition
+Testing successfully verified:
+
+- All eight troubleshooting categories
+- Keyword-based problem recognition
 - Diagnostic follow-up questions
 - Conditional troubleshooting responses
-- Hardware problem recognition
-- Switching troubleshooting categories
+- Conversation state management
+- Input validation
+- Maximum message length validation
+- Unexpected input handling
+- Issue resolution verification
+- Technical support escalation
+- Enter key submission
+- Conversation clearing and restarting
 
-Additional testing will evaluate input
-validation, conversation management,
-error handling, and all eight supported
-troubleshooting categories.
+Exception handling was implemented and reviewed
+but was not deliberately triggered during testing.
+
+For detailed results, see the
+[Testing and Debugging Document](TESTING.md).
+
 
 ## 12. AI-Assisted Development
 
@@ -221,11 +241,14 @@ The developer implemented the generated
 source code, deployed the application,
 and performed initial functional testing.
 
+
 ## 13. Project Documentation
 
 - [Project Planning Document](PROJECT_PLAN.md)
 - [Requirements Specification](requirements.md)
 - [AI Usage Log](AI_PROMPT_LOG.md)
+- [Testing and Debugging](TESTING.md)
+
 
 ## 14. Limitations
 
